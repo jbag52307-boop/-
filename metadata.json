@@ -1,0 +1,6 @@
+{
+  "name": "SoleMate AI - 개인 맞춤형 러닝화 추천",
+  "description": "사용자의 발 형태와 러닝 스타일을 분석하여 최적의 러닝화를 추천하는 AI 서비스입니다.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
